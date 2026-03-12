@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+      <span class="top-banner-font-1">1 suite</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-failed">Suite</span>
+              <span class="suite-name border-passed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,21 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">2 methods, 1 failed,   1 passed</span>
-                  </li>
-                  <li>
-                    <span class="method-list-title failed">Failed methods</span>
-                    <span class="show-or-hide-methods failed">
-                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
-                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
-                    </span>
-                    <div class="method-list-content failed suite-Suite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="tests.AutentificateTests" class="method navigator-link" hash-for-method="loginWithInValidCredentiels">loginWithInValidCredentiels</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                    </div> <!-- method-list-content failed suite-Suite -->
+                    <span class="method-stats">2 methods,   2 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -115,6 +101,11 @@
                       <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
                     </span>
                     <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AutentificateTests" class="method navigator-link" hash-for-method="loginWithInValidCredentiels">loginWithInValidCredentiels</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="tests.AutentificateTests" class="method navigator-link" hash-for-method="loginWithValidCredentiels">loginWithValidCredentiels</a> <!-- method navigator-link -->
@@ -132,9 +123,9 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-failed">
+          <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
+              <img src="passed.png"/>
               <span class="class-name">tests.AutentificateTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -143,21 +134,8 @@
                   <a name="loginWithInValidCredentiels">
                   </a> <!-- loginWithInValidCredentiels -->
                   <span class="method-name">loginWithInValidCredentiels</span>
-                  <div class="stack-trace">java.lang.AssertionError: expected [https://www.saucedemo.com] but found [https://www.saucedemo.com/]
-	at tests.AutentificateTests.loginWithInValidCredentiels(AutentificateTests.java:52)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 33 stack frames
-</div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">tests.AutentificateTests</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
                   <a name="loginWithValidCredentiels">
@@ -222,13 +200,13 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(2);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'loginWithInValidCredentiels')
+data.setCell(0, 1, 'loginWithValidCredentiels')
 data.setCell(0, 2, 'tests.AutentificateTests')
-data.setCell(0, 3, 1032);
+data.setCell(0, 3, 691);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'loginWithValidCredentiels')
+data.setCell(1, 1, 'loginWithInValidCredentiels')
 data.setCell(1, 2, 'tests.AutentificateTests')
-data.setCell(1, 3, 753);
+data.setCell(1, 3, 582);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
@@ -266,33 +244,31 @@ return data;
               </div> <!-- configuration-suite before -->
               <div class="configuration-method before">
                 <span class="method-name">setupTest(chrome, public void tests.AutentificateTests.loginWithInValidCredentiels() throws java.io.IOExceptio...)</span>
-                <span class="method-start">779 ms</span>
+                <span class="method-start">489 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">loginWithInValidCredentiels</span>
-                <span class="method-start">5758 ms</span>
+                <span class="method-start">4558 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">cleanTest(public void tests.AutentificateTests.loginWithInValidCredentiels() throws java.io.IOException, [Test...)</span>
-                <span class="method-start">6803 ms</span>
+                <span class="method-start">5144 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setupTest(chrome, public void tests.AutentificateTests.loginWithValidCredentiels() throws java.io.IOException)</span>
-                <span class="method-start">7359 ms</span>
+                <span class="method-start">5456 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">loginWithValidCredentiels</span>
-                <span class="method-start">10063 ms</span>
+                <span class="method-start">8060 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">cleanTest(public void tests.AutentificateTests.loginWithValidCredentiels() throws java.io.IOException, [TestRe...)</span>
-                <span class="method-start">10822 ms</span>
+                <span class="method-start">8753 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-suite after">
                 <span class="method-name">runAfterSuite</span>
-                <span class="method-start">11170 ms</span>
+                <span class="method-start">9240 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

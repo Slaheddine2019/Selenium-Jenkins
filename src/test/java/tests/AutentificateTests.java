@@ -48,7 +48,7 @@ public class AutentificateTests extends Setup {
 		commands.clickButton(AuthentificationPage.LoginButton);
 		String actualUrl = driver.getCurrentUrl();
 		//J'ai mis un expected result erronné juste pour declencher une erreur
-		String expectedUrl = "https://www.saucedemo.com";
+		String expectedUrl = "https://www.saucedemo.com/";
 		Assert.assertEquals(actualUrl, expectedUrl);
 
 	}

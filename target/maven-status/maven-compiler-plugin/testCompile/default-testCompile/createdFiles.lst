@@ -1,0 +1,5 @@
+tests\AutentificateTests.class
+utils\Setup.class
+utils\CommandsUtils.class
+utils\BasePage.class
+pages\AuthentificationPage.class
